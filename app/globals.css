@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* === ROOT VARIABLE SETUP === */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --accent: #0a3a67;
+  --highlight: #f6c000;
+}
+
+/* === Tailwind Theme Integration === */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-highlight: var(--highlight);
+  --font-sans: var(--font-geist-sans, Arial, Helvetica, sans-serif);
+  --font-mono: var(--font-geist-mono, monospace);
+}
+
+/* === DARK MODE === */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --accent: #f6c000;
+    --highlight: #0a3a67;
+  }
+}
+
+/* === BASE STYLING === */
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+/* === Link and Selection Styling === */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--highlight);
+}
+::selection {
+  background: var(--highlight);
+  color: #0a0a0a;
+}
+
+/* === Custom Animations === */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* === Reusable Utility for Shimmer === */
+.animate-shimmer {
+  animation: shimmer 1.5s infinite linear;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+}
+
+/* === Smooth Fade-in for all sections === */
+section {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
