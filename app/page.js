@@ -19,7 +19,7 @@ export default async function Home() {
             Menginspirasi Generasi Digital
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed max-w-3xl mx-auto sm:mx-0">
-            Himpunan Mahasiswa Informatika (HIMA) Universitas Siber Asia adalah wadah
+            HIMATIKA (Himpunan Mahasiswa Informatika) Universitas Siber Asia adalah wadah
             yang mendukung pengembangan keterampilan, inovasi, dan kolaborasi mahasiswa
             di bidang teknologi informasi.
           </p>
@@ -56,7 +56,7 @@ export default async function Home() {
               “Informatika Berkarya, Inovatif, dan Kolaboratif”
             </h3>
             <p className="text-gray-200 max-w-3xl mx-auto leading-relaxed">
-              HIMA Informatika UNSIA hadir untuk mengembangkan potensi mahasiswa dalam
+              HIMATIKA UNSIA hadir untuk mengembangkan potensi mahasiswa dalam
               akademik, sosial, dan teknologi guna membentuk generasi Informatika yang
               unggul dan berdampak positif bagi masyarakat digital.
             </p>

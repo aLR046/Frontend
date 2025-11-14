@@ -36,7 +36,7 @@ export default function ProkerContent({ data }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        Program Kerja HIMA Informatika
+        Program Kerja HIMATIKA
       </motion.h1>
 
       <div className="divide-y divide-gray-200 dark:divide-gray-700 border rounded-xl overflow-hidden shadow-md">

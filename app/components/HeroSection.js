@@ -25,13 +25,14 @@ export default function HeroSection({ beritas = [] }) {
         >
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
             Selamat Datang di{" "}
-            <span className="text-[#f6c000]">HIMA Informatika UNSIA</span>
+            <span className="text-[#f6c000]">HIMATIKA Universitas Siber Asia</span>
           </h1>
 
           <p className="text-lg text-gray-200 mb-8 max-w-xl mx-auto md:mx-0 leading-relaxed">
-            Himpunan Mahasiswa Informatika Universitas Siber Asia adalah wadah bagi
-            mahasiswa untuk berkreasi, berinovasi, dan berkontribusi aktif dalam
-            membangun dunia digital yang lebih baik.
+            HIMATIKA adalah Wadah Aspirasi, Inovasi, dan Kreasi Mahasiswa Informatika untuk
+            Mencetak Pemimpin Teknologi Masa Depan. HIMATIKA juga adalah Rumah bagi
+            Mahasiswa Informatika. Maka dari itu, mari kita Bersinergi, Belajar, dan Bertumbuh
+            Bersama dalam Naungan Himpunan Mahasiswa Informatika Universitas Siber Asia.
           </p>
 
           {/* === Tombol Aksi === */}

@@ -22,7 +22,7 @@ export default async function PengurusPage() {
     return (
       <main className="max-w-6xl mx-auto p-8">
         <h1 className="text-4xl font-bold text-blue-700 mb-10 text-center">
-          Struktur Pengurus HIMA Informatika {ketua?.periode || ""}
+          Struktur Pengurus HIMATIKA {ketua?.periode || ""}
         </h1>
 
         {ketua && <KetuaHero ketua={ketua} />}

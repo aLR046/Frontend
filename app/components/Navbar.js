@@ -42,7 +42,7 @@ export default function Navbar() {
           />
           <div className="font-bold leading-tight">
             <h1 className="text-lg sm:text-xl text-white tracking-wide">
-              HIMA INFORMATIKA
+              HIMATIKA
             </h1>
             <p className="text-xs sm:text-sm text-[#f6c000] font-semibold">
               UNIVERSITAS SIBER ASIA
